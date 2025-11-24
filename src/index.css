@@ -1,0 +1,17 @@
+@import "tailwindcss";
+body {
+  font-family: "Poppins", sans-serif;
+}
+@theme inline {
+  --color-nav-btn: #7c3aed;
+  --color-herro-bg-t: #1a1a2e;
+  --color-herro-bg-b: #0f0f1e;
+  --color-primary-30: rgba(124, 58, 237, 0.3);
+  --color-herro-text: rgba(124, 58, 237, 1);
+  --color-white-10: rgba(255, 255, 255, 1);
+}
+@layer components {
+  .contain {
+    @apply w-full max-w-[1248px] mx-auto px-2;
+  }
+}
