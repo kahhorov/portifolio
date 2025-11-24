@@ -4,7 +4,7 @@ function HerroText() {
   return (
     <div className="contain mt-10 lg:mt-48 flex flex-col text-center justify-center items-center lg:text-start lg:justify-start lg:items-start">
       <div className="bg-primary-30 border border-[rgba(124, 58, 237, 0.1)] text-herro-text py-2.5 px-4 rounded-2xl w-[201px] text-sm mb-8">
-        👋 Hello, I'm Asadbek
+        👋 Hello, I'm Sherjahon
       </div>
       <div className="text-white">
         <h1 className="text-2xl lg:text-7xl lg:w-[612px] lg:leading-[72px] mb-4">
